@@ -1,12 +1,66 @@
-# React + Vite
+# React Authentication Task
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern Login and Sign-Up application built with React, Vite, and Tailwind CSS.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Login Screen**: Clean and minimalist design with username and password fields
+- **Sign-Up Screen**: Two-column layout with comprehensive form fields
+- **Form Validation**: Real-time validation for all input fields
+- **Responsive Design**: Works seamlessly on desktop and mobile devices
+- **Reusable Components**: Modular Input and Button components
+- **Routing**: Smooth navigation between Login and Sign-Up screens
 
-## Expanding the ESLint configuration
+## Validation Rules
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Name**: Only alphabets allowed
+- **Username**: Alphanumeric values with special characters
+- **Password**: Alphanumeric values with special characters (must be different from username)
+- **Confirm Password**: Must match the password
+- **Email**: Valid email format (like Google email)
+- **Phone**: Country code and phone number format (e.g., +1234567890)
+
+## Getting Started
+
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+2. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+3. Open your browser and navigate to `http://localhost:5173`
+
+## Project Structure
+
+```
+src/
+├── components/
+│   ├── Input.jsx          # Reusable input component with validation
+│   ├── Button.jsx         # Reusable button component
+│   ├── Login.jsx          # Login screen component
+│   └── SignUp.jsx         # Sign-up screen component
+├── utils/
+│   └── validation.js      # Validation utility functions
+├── App.jsx                # Main app component with routing
+└── main.jsx               # Application entry point
+```
+
+## Technologies Used
+
+- **React 19** - Modern React with latest features
+- **React Router DOM** - Client-side routing
+- **Tailwind CSS** - Utility-first CSS framework
+- **Vite** - Fast build tool and development server (replaces deprecated Create React App)
+
+## Why Vite?
+
+This project uses **Vite** instead of Create React App because:
+- **Faster** - Lightning-fast development server and build times
+- **Hot Module Replacement (HMR)** - Instant updates during development
+- **Modern** - Built for modern JavaScript and ES modules
+- **Better Tooling** - Superior development experience
+- **Create React App is deprecated** - Vite is the recommended modern alternative
